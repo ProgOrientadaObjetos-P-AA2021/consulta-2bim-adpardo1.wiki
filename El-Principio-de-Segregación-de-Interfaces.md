@@ -25,6 +25,7 @@ Si la interfaz forma parte de tu código, divídela en varias interfaces que def
 
 Un ejemplo de mala implementeacion seria 
 (imagen 3)
+
 Y su buena implementacion vendria a ser la siguiente 
 (imagen 4)
 
